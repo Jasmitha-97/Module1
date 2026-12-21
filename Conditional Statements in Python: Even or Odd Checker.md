@@ -1,3 +1,4 @@
+# Jasmitha Jayani P (26013899)
 # Conditional Statements in Python: Even or Odd Checker
 
 ## 🎯 Aim
@@ -12,7 +13,20 @@ To write a Python program to check whether the given number is **even** or **odd
 4. End the program.
 
 ## 🧾 Program
-
+```
+a=int(input())
+if a%2==0:
+    print("EVEN")
+else:
+    print("ODD")
+```
 ## Output
+<img width="276" height="173" alt="750854932-5eb3b846-b698-4e2b-a741-c57c6dec4d0d" src="https://github.com/user-attachments/assets/6bd59b98-9cbb-4728-a7ed-df4268dceb5c" />
+<img width="237" height="177" alt="750854841-bf71a87c-8e6e-4ad5-859f-eafd244079c4" src="https://github.com/user-attachments/assets/2932391a-8093-4c80-8aac-da0626f2c26b" />
 
 ## Result
+Successfully wrote a Python program to check whether the given number is even or odd using if...else statements.
+
+
+
+
